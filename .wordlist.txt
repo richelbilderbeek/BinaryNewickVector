@@ -6,3 +6,8 @@ Richèl
 Whitespace
 codecov
 io
+CI
+GoatCounter
+Zensical
+ID
+GPL
